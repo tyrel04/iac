@@ -42,3 +42,19 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Plan files
+*.tfplan
+tfplan
+
+# Backup files
+*.backup
+
+# Executables
+*.exe
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
