@@ -1,5 +1,6 @@
 # Local .terraform directories
 .terraform/
+.terraform.lock.hcl
 
 # .tfstate files
 *.tfstate
@@ -58,3 +59,7 @@ tfplan
 Thumbs.db
 .vscode/
 *.swp
+
+# Sensitive
+state.config
+terraform.tfvars

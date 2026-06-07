@@ -5,7 +5,7 @@ terraform {
       version = "~>4.71.0"
     }
     azapi = {
-      source  = "azure/azapi"  
+      source  = "azure/azapi"
       version = "~> 2.0"
     }
   }
@@ -13,7 +13,8 @@ terraform {
 }
 
 provider "azurerm" {
-  subscription_id = var.azure_subscription_id
+  subscription_id     = var.azure_subscription_id
+  storage_use_azuread = true
   features {}
 }
 
